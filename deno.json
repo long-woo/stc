@@ -63,7 +63,7 @@
     "@std/fmt/colors": "jsr:@std/fmt@^1.0.10/colors",
     "@std/fs": "jsr:@std/fs@^1.0.24",
     "@std/path": "jsr:@std/path@^1.1.6",
-    "diff": "npm:diff@^9.0.0",
+    "diff": "npm:diff@^10.0.0",
     "analytics": "npm:analytics@0.8.19",
     "@analytics/google-analytics": "npm:@analytics/google-analytics@1.1.0",
     "micromatch": "npm:micromatch@4.0.8",
